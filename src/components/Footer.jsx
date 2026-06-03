@@ -5,12 +5,11 @@ export default function Footer({ onSellClick }) {
       {/* FULL WIDTH BACKGROUND */}
       <div className="bg-slate-900 rounded-3xl mx-3 sm:mx-6 lg:mx-8 shadow-[0_20px_60px_rgba(0,0,0,0.25)]">
 
-        {/* ALIGNED CONTENT (same as About section) */}
+        {/* ALIGNED CONTENT */}
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
           {/* CTA */}
           <div className="border-b border-slate-800 py-6 sm:py-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
-
             <div>
               <h2 className="text-lg sm:text-xl font-bold text-white">
                 Ready to find your perfect car?
@@ -19,15 +18,13 @@ export default function Footer({ onSellClick }) {
                 Browse our verified fleet or speak to our team today.
               </p>
             </div>
-
             <div className="flex gap-2 w-full sm:w-auto">
               <a
-                href="tel:+918466996629"
+                href="tel:+919160370305"
                 className="flex-1 sm:flex-none text-center px-4 py-2 rounded-lg border border-slate-700 text-white text-sm font-medium hover:border-slate-500 transition"
               >
                 Call Us
               </a>
-
               <a
                 href="/#fleet"
                 className="flex-1 sm:flex-none text-center px-4 py-2 rounded-lg btn-primary text-white text-sm font-medium shadow-md"
@@ -35,7 +32,6 @@ export default function Footer({ onSellClick }) {
                 Browse →
               </a>
             </div>
-
           </div>
 
           {/* Main Footer */}
@@ -46,15 +42,13 @@ export default function Footer({ onSellClick }) {
               <div className="col-span-2 md:col-span-1">
                 <div className="flex items-center gap-2 mb-3">
                   <div className="w-8 h-8 rounded-lg bg-white/10 flex items-center justify-center overflow-hidden">
-                    <img src="/logo.png" alt="carxperts.in logo" className="w-full h-full object-contain" />
+                    <img src="/logo.png" alt="Mohan Cars logo" className="w-full h-full object-contain" />
                   </div>
-                  <h1 className="text-lg font-bold text-white">carxperts.in</h1>
+                  <h1 className="text-lg font-bold text-white">Mohan Cars</h1>
                 </div>
-
                 <p className="text-xs text-slate-400 mb-3">
-                  Vijayawada's trusted pre-owned car dealership.
+                  Visakhapatnam's trusted pre-owned car dealership.
                 </p>
-
                 <div className="flex flex-wrap gap-2">
                   <span className="text-[10px] px-2 py-1 rounded bg-slate-800 text-slate-300">ISO Certified</span>
                   <span className="text-[10px] px-2 py-1 rounded bg-slate-800 text-slate-300">150-Point Check</span>
@@ -87,19 +81,18 @@ export default function Footer({ onSellClick }) {
               {/* Contact */}
               <address className="not-italic">
                 <h3 className="text-xs font-semibold text-white mb-3 uppercase">Contact</h3>
-
                 <div className="space-y-2 text-xs text-slate-400">
-                  <a href="tel:+918466996629" className="block hover:text-white">
-                    📞 +91 84669 96629
+                  <a href="tel:+919160370305" className="block hover:text-white">
+                    📞 +91 91603 70305
                   </a>
-                  <a href="https://wa.me/918466996629" target="_blank" rel="noopener noreferrer" className="block hover:text-green-400">
+                  <a href="https://wa.me/919160370305" target="_blank" rel="noopener noreferrer" className="block hover:text-green-400">
                     💬 WhatsApp Us
                   </a>
-                  <a href="https://maps.app.goo.gl/vb4cLMC7tRED9Pdg6" target="_blank" rel="noopener noreferrer" className="block hover:text-sky-400">
-                    📍 Vijayawada, Andhra Pradesh
+                  <a href="https://maps.app.goo.gl/zx4wVmoQiwRtQYwE7" target="_blank" rel="noopener noreferrer" className="block hover:text-sky-400">
+                    📍 Old Resapuvanepalem Rd,<br />
+                    Dwarakanagar, Visakhapatnam
                   </a>
                 </div>
-
                 <button
                   onClick={onSellClick}
                   className="mt-4 w-full py-2.5 rounded-lg btn-primary text-white text-xs font-semibold shadow-md"
@@ -112,7 +105,7 @@ export default function Footer({ onSellClick }) {
 
             {/* Bottom */}
             <div className="mt-8 pt-4 border-t border-slate-800 flex flex-col sm:flex-row justify-between gap-2 text-[11px] text-slate-500">
-              <p>© {new Date().getFullYear()} carxperts.in — Vijayawada, Andhra Pradesh</p>
+              <p>© {new Date().getFullYear()} Mohan Cars — Visakhapatnam, Andhra Pradesh</p>
               <div className="flex gap-4">
                 <span className="hover:text-slate-300 cursor-pointer">Privacy</span>
                 <span className="hover:text-slate-300 cursor-pointer">Terms</span>

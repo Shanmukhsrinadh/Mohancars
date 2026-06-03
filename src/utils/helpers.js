@@ -26,6 +26,6 @@ export function buildSellWhatsAppMessage(form) {
   );
 }
 
-export const WHATSAPP_NUMBER = '918466996629';
-export const CALL_NUMBER = '+91 84669 96629';
-export const MAPS_URL = 'https://maps.app.goo.gl/vb4cLMC7tRED9Pdg6';
+export const WHATSAPP_NUMBER = '919160370305';
+export const CALL_NUMBER = '+91 91603 70305';
+export const MAPS_URL = 'https://maps.app.goo.gl/zx4wVmoQiwRtQYwE7';

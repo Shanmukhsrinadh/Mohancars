@@ -1,5 +1,5 @@
 const MILESTONES = [
-  { year: '2014', event: 'Founded in Vijayawada with 5 cars and a big dream — to make used car buying honest.' },
+  { year: '2014', event: 'Founded in Visakhapatnam with 5 cars and a big dream — to make used car buying honest.' },
   { year: '2017', event: 'Expanded to 3 cities. Crossed 500 happy customers and launched finance tie-ups.' },
   { year: '2020', event: 'Went digital-first with virtual tours and doorstep delivery during the pandemic.' },
   { year: '2024', event: 'Now serving Andhra Pradesh, 2000+ cars sold, and rated 4.9★ by our customers.' },
@@ -22,7 +22,7 @@ export default function AboutSection() {
               Built on trust.
             </h2>
             <p className="text-slate-500 leading-relaxed mb-5">
-              carxperts.in started in Vijayawada with one simple goal — to make buying a pre-owned car feel safe and stress-free. Our founder spent years watching families overpay for cars they couldn't fully trust and decided to fix that. Not with gimmicks, but with transparency.
+              Mohan Cars started right here in Visakhapatnam with one simple goal — to make buying a pre-owned car feel safe and stress-free. Our founder spent years watching families overpay for cars they couldn't fully trust and decided to fix that. Not with gimmicks, but with transparency.
             </p>
             <p className="text-slate-500 leading-relaxed mb-8">
               Every car in our fleet goes through a rigorous 150-point check. Every price is what you pay — no dealer markups, no hidden service charges, no last-minute surprises. We believe buying a used car should feel as good as buying a new one.
@@ -40,13 +40,11 @@ export default function AboutSection() {
 
           {/* Right: Timeline */}
           <div className="relative fade-in">
-            {/* Background accent */}
             <div className="absolute -top-8 -right-8 w-72 h-72 rounded-full bg-gradient-to-br from-sky-50 to-indigo-50 blur-2xl opacity-80 pointer-events-none" />
 
             <div className="relative space-y-0">
               {MILESTONES.map((m, i) => (
                 <div key={m.year} className="flex gap-5">
-                  {/* Timeline spine */}
                   <div className="flex flex-col items-center">
                     <div className="w-10 h-10 rounded-full btn-primary flex items-center justify-center text-white text-xs font-black shadow-md flex-shrink-0">
                       {m.year.slice(2)}
@@ -55,7 +53,6 @@ export default function AboutSection() {
                       <div className="w-0.5 flex-1 bg-gradient-to-b from-sky-300 to-indigo-200 my-1 min-h-8" />
                     )}
                   </div>
-                  {/* Content */}
                   <div className={`pb-8 ${i === MILESTONES.length - 1 ? 'pb-0' : ''}`}>
                     <p className="text-xs font-bold text-sky-600 uppercase tracking-wider mb-1">{m.year}</p>
                     <p className="text-slate-700 text-sm leading-relaxed">{m.event}</p>
